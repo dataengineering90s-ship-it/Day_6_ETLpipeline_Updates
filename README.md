@@ -1,4 +1,4 @@
-\# Simple ETL Pipeline with Python \& PostgreSQL ✨
+## Simple ETL Pipeline with Python \& PostgreSQL ✨
 
 
 
