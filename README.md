@@ -206,7 +206,7 @@ Below are enhancements planned for the next version of this ETL project:
 
 
 
-##📸 6. Screenshot
+## 📸 6. Screenshot
 
 ![Database Table](images/sales_table.png)
 
@@ -216,7 +216,7 @@ Below are enhancements planned for the next version of this ETL project:
 
 
 
-##🧪 7. Exercises
+## 🧪 7. Exercises
 
 
 
