@@ -16,7 +16,7 @@ The project demonstrates \*\*core data engineering skills\*\* such as modular ET
 
 
 
-\## ✨ 1. Project Explanation
+## ✨ 1. Project Explanation
 
 
 
@@ -38,7 +38,7 @@ The project demonstrates \*\*core data engineering skills\*\* such as modular ET
 
 
 
-\## 📁 2. Folder Structure
+## 📁 2. Folder Structure
 
 
 
@@ -82,7 +82,7 @@ etl\_project/
 
 
 
-\## ▶️ 3. How to Run
+## ▶️ 3. How to Run
 
 
 
@@ -132,7 +132,7 @@ etl\_project/
 
 
 
-🧪 4. Sample SQL Queries
+## 🧪 4. Sample SQL Queries
 
 
 
@@ -178,7 +178,7 @@ etl\_project/
 
 
 
-\## 🚀 5. Future Improvements
+## 🚀 5. Future Improvements
 
 
 
@@ -206,15 +206,17 @@ Below are enhancements planned for the next version of this ETL project:
 
 
 
-\##📸 6. Screenshot
+##📸 6. Screenshot
 
 ![Database Table](images/sales_table.png)
+
+
 
 ---
 
 
 
-\##🧪 7. Exercises
+##🧪 7. Exercises
 
 
 
