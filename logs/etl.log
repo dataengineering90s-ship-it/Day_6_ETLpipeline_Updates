@@ -1,0 +1,49 @@
+2025-11-27 12:12:55,105 - INFO - ETL pipeline started
+2025-11-27 12:12:55,106 - INFO - Starting extraction from data/sales.csv
+2025-11-27 12:12:55,114 - INFO - Extraction completed successfully. 20 rows loaded.
+2025-11-27 12:12:55,114 - INFO - Cleaning step started
+2025-11-27 12:12:55,120 - INFO - Removed duplicates. Shape before: (20, 5), after: (20, 5)
+2025-11-27 12:12:55,120 - INFO - Cleaning step finished successfully
+2025-11-27 12:12:55,120 - INFO - Load step started
+2025-11-27 12:12:55,171 - INFO - Database connection established
+2025-11-27 12:12:55,176 - ERROR - Error during loading: ERREUR:  la colonne « order_id » de la relation « sales » n'existe pas
+LINE 2:         INSERT INTO sales (order_id, product, quantity, tota...
+                                   ^
+
+2025-11-27 12:12:55,176 - INFO - Database connection closed
+2025-11-27 12:12:55,176 - INFO - Load step finished successfully
+2025-11-27 12:12:55,176 - ERROR - ETL pipeline failed: ERREUR:  la colonne « order_id » de la relation « sales » n'existe pas
+LINE 2:         INSERT INTO sales (order_id, product, quantity, tota...
+                                   ^
+
+2025-11-27 12:16:49,128 - INFO - ETL pipeline started
+2025-11-27 12:16:49,128 - INFO - Starting extraction from data/sales.csv
+2025-11-27 12:16:49,132 - INFO - Extraction completed successfully. 20 rows loaded.
+2025-11-27 12:16:49,132 - INFO - Cleaning step started
+2025-11-27 12:16:49,133 - INFO - Removed duplicates. Shape before: (20, 5), after: (20, 5)
+2025-11-27 12:16:49,133 - INFO - Cleaning step finished successfully
+2025-11-27 12:16:49,133 - INFO - Load step started
+2025-11-27 12:16:49,164 - INFO - Database connection established
+2025-11-27 12:16:49,167 - ERROR - Error during loading: ERREUR:  la relation « sales » n'existe pas
+LINE 2:         INSERT INTO sales (order_id, product, quantity, tota...
+                            ^
+
+2025-11-27 12:16:49,167 - INFO - Database connection closed
+2025-11-27 12:16:49,167 - INFO - Load step finished successfully
+2025-11-27 12:16:49,167 - ERROR - ETL pipeline failed: ERREUR:  la relation « sales » n'existe pas
+LINE 2:         INSERT INTO sales (order_id, product, quantity, tota...
+                            ^
+
+2025-11-27 12:19:04,951 - INFO - ETL pipeline started
+2025-11-27 12:19:04,951 - INFO - Starting extraction from data/sales.csv
+2025-11-27 12:19:04,956 - INFO - Extraction completed successfully. 20 rows loaded.
+2025-11-27 12:19:04,956 - INFO - Cleaning step started
+2025-11-27 12:19:04,956 - INFO - Removed duplicates. Shape before: (20, 5), after: (20, 5)
+2025-11-27 12:19:04,957 - INFO - Cleaning step finished successfully
+2025-11-27 12:19:04,957 - INFO - Load step started
+2025-11-27 12:19:04,994 - INFO - Database connection established
+2025-11-27 12:19:05,019 - INFO - Ensured 'sales' table exists
+2025-11-27 12:19:05,027 - INFO - 20 rows inserted/updated successfully
+2025-11-27 12:19:05,027 - INFO - Database connection closed
+2025-11-27 12:19:05,027 - INFO - Load step finished successfully
+2025-11-27 12:19:05,027 - INFO - ETL pipeline finished successfully \u2705
